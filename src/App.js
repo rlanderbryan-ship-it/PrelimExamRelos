@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Sample update
+          Sample branch
         </a>
       </header>
     </div>
